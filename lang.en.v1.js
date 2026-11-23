@@ -468,5 +468,4 @@ I18n.add("en", {
   "ダーク": "Dark",
   "ライト": "Light",
   "パソコンやスマホの設定に合わせる": "Follow your device's setting",
-  "背景の画像が何枚もあるなら、<a href=\"https://shiki365.github.io/scene-maker/\">シーンメーカー</a>で、この枠を付けたシーンをまとめて作れます。": "With many background images, <a href=\"https://shiki365.github.io/scene-maker/\">Scene Maker</a> makes the scenes with this frame on them in one go.",
 });
